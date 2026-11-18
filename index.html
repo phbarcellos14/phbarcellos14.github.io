@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paulo Henrique - Projects</title>
+<meta name="description" content="Paulo Henrique, 6th grade, Brazil: OBI (Brazilian Olympiad in Informatics) training log and NASA Space Apps Challenge 2026 project.">
+<style>
+:root{--bg:#070c20;--panel:#0f1736;--line:#22305f;--text:#e9edfa;--muted:#9fb0d8;--blue:#2f6bff;--yellow:#e3f23b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+[data-lang=en] .pt{display:none}[data-lang=pt] .en{display:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header.top{display:flex;justify-content:flex-end;gap:8px;padding:14px 0}
+header.top button{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+[data-lang=en] #b-en,[data-lang=pt] #b-pt{background:var(--blue);border-color:var(--blue)}
+.hero{padding:30px 0 10px}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:0 0 10px}
+.hero h1 b{color:var(--yellow)}
+.lead{color:var(--muted);font-size:1.12em;max-width:740px}
+h2{margin:40px 0 12px;font-size:1.5em}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:22px 0}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.chip b{display:block;font-size:1.5em;color:var(--yellow)}.chip span{color:var(--muted);font-size:.92em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column}
+.card h3{margin:0 0 4px;font-size:1.25em}.tag{color:var(--yellow);font-size:.85em;margin:0 0 8px}
+.card p{margin:6px 0}.card .links{margin-top:auto;padding-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+a.btn{background:var(--blue);color:#fff;text-decoration:none;border-radius:8px;padding:7px 12px;font-size:.95em}
+a.btn.alt{background:transparent;border:1px solid var(--line);color:var(--text)}
+a.btn:hover{filter:brightness(1.15)}
+a{color:#8fb0ff}
+footer{margin:56px 0 30px;color:var(--muted);font-size:.9em;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><button id="b-en" onclick="setLang('en')">English</button><button id="b-pt" onclick="setLang('pt')">Português</button></header>
+
+<section class="hero">
+<h1><span class="en">Hi, I'm <b>Paulo</b>.</span><span class="pt">Oi, eu sou o <b>Paulo</b>.</span></h1>
+<p class="lead en">I am a 6th-grade student in Brazil. I like to understand how complex systems work, from algorithms to the nervous system, and to build things with them. My long-term goal is to become a physician-researcher who integrates neuroscience and technology. This page is the front door to my projects.</p>
+<p class="lead pt">Sou aluno do 6º ano, no Brasil. Gosto de entender como sistemas complexos funcionam, dos algoritmos ao sistema nervoso, e de construir coisas com isso. Meu objetivo é ser médico-pesquisador, integrando neurociência e tecnologia. Esta página é a porta de entrada dos meus projetos.</p>
+<div class="chips">
+<div class="chip"><b>2nd · 1st</b><span class="en">in Brazil at the OBI (2024, 2025), both gold</span><span class="pt">do Brasil na OBI (2024, 2025), ambos ouro</span></div>
+<div class="chip"><b>7th / 1,012</b><span class="en">Programação Mirim 2026, silver medal</span><span class="pt">Programação Mirim 2026, medalha de prata</span></div>
+<div class="chip"><b>UNICAMP</b><span class="en">invited to the OBI Olympic Week, Dec 6-12, 2026</span><span class="pt">convidado para a Semana Olímpica da OBI, 6 a 12/12/2026</span></div>
+</div>
+</section>
+
+<h2><span class="en">Projects</span><span class="pt">Projetos</span></h2>
+<div class="grid">
+
+<article class="card">
+<p class="tag">OBI · C / C++</p>
+<h3><span class="en">OBI Training Log</span><span class="pt">Diário de treino da OBI</span></h3>
+<p class="en">A training log for the Brazilian Olympiad in Informatics: 83 programs, from the first <code>scanf</code> to graph search, drafts and a four-month break included.</p>
+<p class="pt">Um diário de treino para a Olimpíada Brasileira de Informática: 83 programas, do primeiro <code>scanf</code> à busca em grafos, com rascunhos e uma pausa de quatro meses.</p>
+<div class="links">
+<a class="btn" href="https://phbarcellos14.github.io/OBI-Competitive-Programming-6ano-2026/"><span class="en">Open the page</span><span class="pt">Abrir a página</span></a>
+<a class="btn alt" href="https://github.com/phbarcellos14/OBI-Competitive-Programming-6ano-2026"><span class="en">Source code</span><span class="pt">Código-fonte</span></a>
+</div>
+</article>
+
+<article class="card">
+<p class="tag">NASA Space Apps Challenge 2026 · HTML / JavaScript</p>
+<h3>Advanced Space Life Supporter</h3>
+<p class="en">A 3D game and onboard clinical copilot that guides health exams, triage, treatment and emergency care for astronauts, using NASA and CSA data. I led the team. Submitted and under evaluation.</p>
+<p class="pt">Um jogo 3D e copiloto clínico de bordo que guia exames, triagem, tratamento e atendimento de emergência de astronautas, com dados da NASA e da CSA. Liderei a equipe. Projeto enviado e em avaliação.</p>
+<div class="links">
+<a class="btn" href="https://phbarcellos14.github.io/Hackathon-NASA_6ano_2026/"><span class="en">Open the app</span><span class="pt">Abrir o app</span></a>
+<a class="btn alt" href="https://github.com/phbarcellos14/Hackathon-NASA_6ano_2026"><span class="en">Source code</span><span class="pt">Código-fonte</span></a>
+<a class="btn alt" href="https://youtu.be/pYd9YXKOdg0"><span class="en">Demo video</span><span class="pt">Vídeo</span></a>
+</div>
+</article>
+
+<article class="card">
+<p class="tag">Portfolio</p>
+<h3><span class="en">NeuroTech Portfolio</span><span class="pt">Portfólio NeuroTech</span></h3>
+<p class="en">The full record of my learning process, year by year: olympiads, projects, music, chess and sports, in English and Portuguese.</p>
+<p class="pt">O registro completo do meu processo de aprendizado, ano a ano: olimpíadas, projetos, música, xadrez e esportes, em inglês e português.</p>
+<div class="links">
+<a class="btn" href="https://app.notion.com/p/Paulo-Henrique-Perez-Barcellos-NeuroTech-Portfolio-0084ad5d8d254ea0ad42d8c484aa0a84"><span class="en">Open the portfolio</span><span class="pt">Abrir o portfólio</span></a>
+</div>
+</article>
+
+</div>
+
+<footer>Paulo Henrique &middot; <a href="https://github.com/phbarcellos14">github.com/phbarcellos14</a></footer>
+</div>
+<script>
+function setLang(l){document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;try{localStorage.setItem('lang',l)}catch(e){}}
+try{var s=localStorage.getItem('lang');if(s)setLang(s)}catch(e){}
+</script>
+</body>
+</html>
